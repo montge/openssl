@@ -15,3 +15,4 @@ updates:
       - "openssl/committers"
     cooldown:
       default-days: 7
+      
